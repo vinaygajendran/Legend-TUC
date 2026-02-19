@@ -1,0 +1,4 @@
+ts_iso,event,request_id,client_id,model_id,path,status_code,latency_ms,prompt_tokens,completion_tokens,total_tokens,error_code,error_message,remote_ip
+2026-02-19T10:42:04.974638,chat_success,007ad739-fcaa-4f24-8f2d-2c54d2efe100,anonymous,llama-3.1-8b-instant,/chat,200,542,50,200,250,,,127.0.0.1
+2026-02-19T10:42:19.547360,chat_success,173f0cb4-346c-41d7-a381-456ae2184cea,anonymous,llama-3.1-8b-instant,/chat,200,723,50,200,250,,,127.0.0.1
+2026-02-19T10:44:13.319036,chat_success,7c90a409-4d0f-48ba-b2b4-aa8b3dad5b37,anonymous,llama-3.1-8b-instant,/chat,200,569,50,200,250,,,127.0.0.1

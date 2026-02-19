@@ -1,0 +1,12 @@
+{
+  "_comment": "Per-model quotas (Groq). Set values to null to disable a limit. Units: RPM=requests/minute, RPD=requests/day, TPM=tokens/minute, TPD=tokens/day.",
+  "models": {
+    "llama-3.1-8b-instant": {
+      "rpm": 30,
+      "rpd": 14400,
+      "tpm": 6000,
+      "tpd": 500000
+    }
+  }
+}
+
